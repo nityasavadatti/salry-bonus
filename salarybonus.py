@@ -1,12 +1,15 @@
 import sys
-if len(sys.argv)==2:
-  script_name=sys.argv[0]
-  salary=sys.argv[1]
-else
-script_name=sys.argv[0]
-salary=450000
-bonus=(salary)*0.1
-total_salary=salary+bonus
-print("salary",salary)
-print("bonus",bonus)
-print("total salary",total_salary)
+
+if len(sys.argv) == 2:
+    script_name = sys.argv[0]
+    salary = float(sys.argv[1])   # float() fixed
+else:
+    script_name = sys.argv[0]
+    salary = 450000               # default salary
+
+bonus = salary * 0.10
+total_salary = salary + bonus
+
+print("Salary:", salary)
+print("Bonus:", bonus)
+print("Total Salary:", total_salary)
